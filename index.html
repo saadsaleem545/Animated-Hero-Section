@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shadow Ronin — Hero Section</title>
+
+  <!-- UI Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Separate CSS Files -->
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/hero.css" />
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+<body>
+
+  <!-- Three.js Background Canvas -->
+  <canvas id="webgl-canvas"></canvas>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="logo">
+      <svg class="logo-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M19 3L5 17M21 7L7 21M5 3H21M3 5V21" stroke="#c82828" stroke-width="2" stroke-linecap="round" />
+      </svg>
+      <span class="logo-text">SHADOW <span class="accent">RONIN</span></span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#mastery">Mastery</a>
+      <a href="#the-path">The Path</a>
+      <a href="#careers">Careers</a>
+      <a href="#events">Events</a>
+    </nav>
+
+    <button class="cta-btn" type="button">CONTACT US</button>
+  </header>
+
+  <!-- Large Brush Typography Behind Character -->
+  <main class="hero-stage">
+    <div class="brush-text-container" id="brush-text">
+      <span class="brush-title line-1">SHADOW</span>
+      <span class="brush-title line-2">RONIN</span>
+    </div>
+  </main>
+
+  <!-- Bottom Stats & Socials -->
+  <footer class="hero-footer">
+    <div class="stats">
+      <div class="stat-item">
+        <span class="stat-num">250+</span>
+        <span class="stat-label">Partners Worldwide</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">20+</span>
+        <span class="stat-label">Core Members</span>
+      </div>
+    </div>
+
+    <div class="socials">
+      <a href="#facebook" class="social-icon" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+          <path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V21h3.3z" />
+        </svg>
+      </a>
+      <a href="#youtube" class="social-icon" aria-label="YouTube">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+          <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9A28.4 28.4 0 0 0 2 12a28.4 28.4 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28.4 28.4 0 0 0 22 12a28.4 28.4 0 0 0-.4-4.8zM10 15.1V8.9l5.2 3.1-5.2 3.1z" />
+        </svg>
+      </a>
+      <a href="#github" class="social-icon" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+          <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2z" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Separate JS Files (Order Matters: scene.js first, then parallax.js) -->
+  <script src="./js/scene.js"></script>
+  <script src="./js/parallax.js"></script>
+</body>
+</html>

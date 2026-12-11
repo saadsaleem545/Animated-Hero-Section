@@ -1,0 +1,41 @@
+@font-face {
+  font-family: 'RoadRage';
+  src: url('../fonts/Break Brush.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --bg-dark: #08080a;
+  --text-primary: #f3f3f6;
+  --text-muted: #8a8a93;
+  --accent-crimson: #c82828;
+  --font-brush: 'RoadRage', 'Impact', sans-serif;
+  --font-display: 'Orbitron', sans-serif;
+  --font-body: 'Space Grotesk', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 35%, #132232 0%, #0b1118 55%, var(--bg-dark) 100%);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+#webgl-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: auto;
+}
