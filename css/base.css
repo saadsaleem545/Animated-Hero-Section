@@ -39,3 +39,114 @@ body {
   z-index: 2;
   pointer-events: auto;
 }
+
+/* VIP Shadow Ronin Preloader */
+.ronin-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 45%, #161018 0%, #090b10 58%, #050608 100%);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              visibility 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ronin-preloader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(1.04);
+  pointer-events: none;
+}
+
+.preloader-glow {
+  position: absolute;
+  width: min(520px, 85vw);
+  height: 260px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(200, 40, 40, 0.34) 0%,
+    rgba(130, 18, 28, 0.12) 55%,
+    transparent 78%
+  );
+  filter: blur(26px);
+  animation: pulseGlow 1.6s ease-in-out infinite alternate;
+}
+
+.preloader-core {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.preloader-kanji {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  color: rgba(230, 57, 70, 0.9);
+  text-shadow: 0 0 24px rgba(200, 40, 40, 0.55);
+  animation: kanjiFlicker 1.2s ease-in-out infinite;
+}
+
+.preloader-brand {
+  font-family: var(--font-display, 'Orbitron', sans-serif);
+  font-size: clamp(1rem, 2.5vw, 1.45rem);
+  font-weight: 700;
+  letter-spacing: 0.26em;
+  color: #f4f4f7;
+}
+
+.preloader-brand span {
+  color: #c82828;
+}
+
+.preloader-slash-track {
+  position: relative;
+  width: min(300px, 72vw);
+  height: 3px;
+  margin-top: 6px;
+  background: rgba(243, 243, 246, 0.1);
+  overflow: hidden;
+  transform: skewX(-24deg);
+}
+
+.preloader-slash-bar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #8b141d, #e63946 70%, #ffffff);
+  box-shadow: 0 0 16px rgba(230, 57, 70, 0.9);
+  transition: width 0.14s ease-out;
+}
+
+.preloader-percent {
+  font-family: var(--font-display, 'Orbitron', sans-serif);
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  color: #939aa8;
+}
+
+@keyframes pulseGlow {
+  from {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  to {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes kanjiFlicker {
+  0%, 100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 1;
+  }
+}

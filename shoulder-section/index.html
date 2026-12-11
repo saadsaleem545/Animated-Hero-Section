@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHADOW RONIN — Guild &amp; Disciplines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- VIP Shadow Ronin Preloader -->
+  <div id="ronin-preloader" class="ronin-preloader" aria-hidden="true">
+    <div class="preloader-glow"></div>
+    <div class="preloader-core">
+      <div class="preloader-kanji">影浪人</div>
+      <div class="preloader-brand">SHADOW <span>RONIN</span></div>
+      <div class="preloader-slash-track">
+        <div class="preloader-slash-bar"></div>
+      </div>
+      <div id="preloader-percent" class="preloader-percent">00%</div>
+    </div>
+  </div>
+
+  <canvas id="ember-canvas"></canvas>
+
+  <header class="ronin-header">
+    <a href="../index.html" class="ronin-logo">
+      <div class="ronin-mark"></div>
+      SHADOW <span>RONIN</span>
+    </a>
+    <div class="header-actions">
+      <a href="../index.html" class="back-link">Hero Stage</a>
+      <a href="#summon" class="pill-cta">Start Quest</a>
+    </div>
+  </header>
+
+  <main class="ronin-grid">
+    <section class="left-column">
+      <div class="eyebrow reveal-item">Shadow Ronin Guild</div>
+      <h1 class="editorial-title reveal-item">
+        Forged in Quiet<br />
+        <em>Precision</em>
+      </h1>
+      <p class="editorial-desc reveal-item">
+        We craft resilient interfaces, scalable architectures, and sharp digital
+        experiences without noise.
+      </p>
+
+      <div class="tracks-list">
+        <a href="#track-01" class="track-item reveal-item">
+          <div class="track-left">
+            <span class="track-num">01</span>
+            <div>
+              <div class="track-title">Visual &amp; 3D Craft</div>
+              <div class="track-meta">Interactive Web · Motion · UI</div>
+            </div>
+          </div>
+          <span class="track-arrow">↗</span>
+        </a>
+
+        <a href="#track-02" class="track-item reveal-item">
+          <div class="track-left">
+            <span class="track-num">02</span>
+            <div>
+              <div class="track-title">Core Engineering</div>
+              <div class="track-meta">Systems · APIs · Performance</div>
+            </div>
+          </div>
+          <span class="track-arrow">↗</span>
+        </a>
+
+        <a href="#track-03" class="track-item reveal-item">
+          <div class="track-left">
+            <span class="track-num">03</span>
+            <div>
+              <div class="track-title">Signal &amp; Reach</div>
+              <div class="track-meta">Search · Positioning · Growth</div>
+            </div>
+          </div>
+          <span class="track-arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="bottom-strip reveal-item">
+        <a href="#creed" class="ghost-btn">Read The Creed</a>
+        <p class="crede-note">
+          Built on clarity, ownership, and steady execution in every release.
+        </p>
+      </div>
+    </section>
+
+    <aside class="right-column reveal-frame">
+      <span class="frame-tag">Vanguard // 01</span>
+      <img
+        id="warrior-img"
+        src="../assets/character2.png"
+        alt="Shadow Ronin Vanguard"
+        class="warrior-portrait"
+      />
+    </aside>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
